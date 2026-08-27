@@ -1,0 +1,17 @@
+{
+  "name": "xbotgo-case-study",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Public XbotGo overseas growth case study portfolio site",
+  "license": "MIT",
+  "keywords": ["astro", "portfolio", "case-study", "xbotgo", "static"],
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "^5.17.1"
+  }
+}

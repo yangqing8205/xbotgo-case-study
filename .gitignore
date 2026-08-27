@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.astro/
+.npm-cache/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+.cursor/plans/
+AGENTS.md
+AUDIT_*.md
+*HANDOFF*.md
+FIXES_QUEUE.md
+SPACING-PLAN.md
